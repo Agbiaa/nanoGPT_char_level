@@ -1,20 +1,26 @@
 import math
 import os
+import sys
 
 import matplotlib.pyplot as plt
 import streamlit as st
 import torch
 import torch.nn.functional as F
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.append(os.path.join(HERE, "src"))   # model.py est dans src/
+
 from model import CharGPT
 
 plt.rcParams["text.parse_math"] = False
-HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 @st.cache_resource
 def load():
-    ck = torch.load(os.path.join(HERE, "ckpt_best.pt"), map_location="cpu")
+    path = os.path.join(HERE, "ckpt_best.pt")
+    if not os.path.exists(path):
+        path = os.path.join(HERE, "checkpoints", "ckpt_best.pt")
+    ck = torch.load(path, map_location="cpu")
     model = CharGPT(**ck["config"])
     model.load_state_dict(ck["model"])
     model.eval()
