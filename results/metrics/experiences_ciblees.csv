@@ -1,8 +1,0 @@
-prompt,attendu,proba,tete_retiree,proba_sans
-'print(len(x)',),0.582,B3-T3,0.379
-"'values = [1, 2, 3'",],0.408,B3-T1,0.254
-"'config = {""a"": 1'",},0.328,B3-T1,0.103
-"'name = ""alice'","""",0.502,B3-T1,0.274
-'class A:\n    def __init__(sel',f,1.0,B3-T3,0.999
-'for i in range(10)',:,0.838,B3-T1,0.58
-'import numpy as np\nx = n',p,0.137,B3-T0,0.023
