@@ -1,0 +1,13 @@
+def ignore(self):
+        """Return a comparison of required.
+
+        Returns a tuple of a comparison of the path end of an os.path.
+        """
+        return comparison.get(self._state)
+
+    def ignore_path(self):
+        """Returns a path object with the file object for state.
+
+        Of the path end of the path of the path instance of the path.
+
+        Each the given path object is a comparison

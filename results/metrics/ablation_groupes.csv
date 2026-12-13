@@ -1,0 +1,5 @@
+groupe,delta_loss,delta_loss_recopie
+précédent (3 têtes),0.042,1.785
+induction (2 têtes),0.161,5.177
+contrôle (3 têtes),0.046,0.23
+contrôle (2 têtes),0.02,0.024
